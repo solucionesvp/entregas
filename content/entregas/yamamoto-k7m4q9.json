@@ -1,0 +1,431 @@
+{
+  "estado": "borrador",
+  "negocio": "Taller mecánico y eléctrico Yamamoto",
+  "persona": "Christian",
+  "carta": {
+    "saludo": "Christian:",
+    "parrafos": [
+      "Cuando empezamos, Google presentaba tu negocio como «Yamamoto Los Mochis», en la categoría de tienda de repuestos, y la ficha no tenía sitio web.",
+      "Hoy la ficha dice «Taller mecánico y eléctrico Yamamoto», te ubica como taller mecánico y ya tienes una página propia donde conocer tus servicios y escribirte por WhatsApp.",
+      "Te queremos mostrar cómo quedó todo y dejarte el material listo para usar."
+    ],
+    "despedida": "Gracias por la confianza,"
+  },
+  "video": null,
+  "conexion": [
+    {
+      "titulo": "Google Maps",
+      "texto": "Te encuentran cuando buscan un taller. Ahí ven tu nombre, dirección, horario y opiniones."
+    },
+    {
+      "titulo": "Tu página web",
+      "texto": "Conocen tus servicios con calma y te escriben por WhatsApp desde cualquier botón."
+    },
+    {
+      "titulo": "Facebook e Instagram",
+      "texto": "Ven que el taller está activo. Deben decir lo mismo que Google y tu web."
+    }
+  ],
+  "comparaciones": [
+    {
+      "titulo": "Google Maps",
+      "frase": "El nombre y la categoría ahora dicen lo que haces.",
+      "antes": {
+        "datos": [
+          "Nombre: Yamamoto Los Mochis",
+          "Categoría: Tienda de repuestos para automóviles",
+          "Sitio web: no tenía"
+        ],
+        "nota": "Registro de Google Maps del 23 de noviembre de 2026."
+      },
+      "despues": {
+        "imagen": "capturas/google-despues.jpg",
+        "alt": "Ficha de Google con el nombre Taller mecánico y eléctrico Yamamoto"
+      }
+    },
+    {
+      "titulo": "Página web",
+      "frase": "Tu taller ya tiene casa propia: talleryamamoto.com.",
+      "antes": {
+        "datos": [
+          "La ficha de Google no tenía sitio web."
+        ]
+      },
+      "despues": {
+        "imagen": "capturas/web-despues.webp",
+        "alt": "Portada de talleryamamoto.com",
+        "nota": "Captura de talleryamamoto.com del 3 de diciembre de 2026."
+      }
+    },
+    {
+      "titulo": "Facebook",
+      "frase": "Diseñamos una portada y un perfil profesionales, y dejamos configurados los datos de tu página.",
+      "antes": {
+        "imagen": "capturas/facebook-antes.jpg",
+        "alt": "Página de Facebook el 25 de noviembre",
+        "nota": "Cómo estaba el 25 de noviembre de 2026."
+      },
+      "despues": {
+        "imagen": "capturas/portada-preparada.jpg",
+        "avatar": "capturas/perfil-preparado.jpg",
+        "alt": "Portada y foto de perfil profesionales",
+        "nota": "Tu portada y tu foto de perfil profesionales. Puedes descargarlas."
+      }
+    },
+    {
+      "titulo": "Instagram",
+      "frase": "No lo tocamos porque no recibimos los datos de acceso. Te dejamos todo listo para ponerlo.",
+      "antes": {
+        "imagen": "capturas/instagram-antes.jpg",
+        "alt": "Perfil de Instagram como está"
+      },
+      "despues": {
+        "datos": [
+          "Nombre: Taller Yamamoto Los Mochis",
+          "Biografía nueva",
+          "Foto de perfil nueva",
+          "Cinco historias destacadas"
+        ],
+        "nota": "Así debe quedar. En el paso de Instagram tienes todo para ponerlo."
+      }
+    }
+  ],
+  "datos": [
+    {
+      "campo": "Nombre",
+      "valor": "Taller mecánico y eléctrico Yamamoto"
+    },
+    {
+      "campo": "Dirección",
+      "valor": "José María Morelos y Pavón 137 Oriente, Col. Centro, C.P. 81200, Los Mochis, Sinaloa"
+    },
+    {
+      "campo": "Teléfono",
+      "valor": "668 812 1859"
+    },
+    {
+      "campo": "WhatsApp",
+      "valor": "668 828 2888"
+    },
+    {
+      "campo": "Horario",
+      "valor": "Lunes a viernes de 8:00 a. m. a 6:00 p. m. Sábado de 8:00 a. m. a 2:00 p. m. Domingo cerrado."
+    },
+    {
+      "campo": "Zona",
+      "valor": "Los Mochis y alrededores"
+    },
+    {
+      "campo": "Página web",
+      "valor": "talleryamamoto.com"
+    }
+  ],
+  "instagram": {
+    "usuario": "yamamototaller",
+    "foto": "instagram/foto-de-perfil.jpg",
+    "porque": {
+      "titulo": "¿Para qué sirve esto?",
+      "texto": "El nombre, la biografía, el enlace y las destacadas dicen a qué te dedicas y dónde estás. Ayudan a tu posicionamiento y a que llegues a más gente."
+    },
+    "campos": [
+      {
+        "titulo": "Nombre",
+        "texto": "Taller Yamamoto Los Mochis",
+        "para": "Lleva las palabras con las que te buscan: taller y Los Mochis."
+      },
+      {
+        "titulo": "Biografía",
+        "texto": "Taller mecánico y eléctrico en Los Mochis\nAfinación · Frenos · Suspensión · Diagnóstico\nWhatsApp 668 828 2888\nMorelos 137 Ote., Centro",
+        "para": "Dice qué haces, dónde estás y cómo escribirte."
+      },
+      {
+        "titulo": "Enlace",
+        "texto": "https://talleryamamoto.com",
+        "para": "Lleva a la gente a tu página web."
+      },
+      {
+        "titulo": "Dirección",
+        "texto": "José María Morelos y Pavón 137 Oriente, Col. Centro, Los Mochis, Sinaloa",
+        "para": "Ubica tu negocio en tu ciudad."
+      },
+      {
+        "titulo": "Teléfono",
+        "texto": "668 812 1859",
+        "para": "Permite llamarte desde el perfil."
+      },
+      {
+        "titulo": "WhatsApp",
+        "texto": "668 828 2888",
+        "para": "Convierte la visita en conversación."
+      }
+    ],
+    "notaDestacados": "Son el menú de tu perfil: quien llega encuentra servicios, ubicación y contacto sin buscar.",
+    "destacados": [
+      {
+        "nombre": "Servicios",
+        "imagen": "instagram/destacado-servicios.jpg",
+        "contenido": "Historias con la lista de servicios."
+      },
+      {
+        "nombre": "Afinación",
+        "imagen": "instagram/destacado-afinacion.jpg",
+        "contenido": "Historias de afinación y cambio de aceite."
+      },
+      {
+        "nombre": "Flotillas",
+        "imagen": "instagram/destacado-flotillas.jpg",
+        "contenido": "Historias con las condiciones para flotillas."
+      },
+      {
+        "nombre": "Ubicación",
+        "imagen": "instagram/destacado-ubicacion.jpg",
+        "contenido": "Historias con el mapa y el horario."
+      },
+      {
+        "nombre": "Contacto",
+        "imagen": "instagram/destacado-contacto.jpg",
+        "contenido": "Historias con el botón de WhatsApp y el teléfono."
+      }
+    ],
+    "pasos": [
+      "En Instagram entra a Editar perfil y cambia foto, nombre, biografía y enlace.",
+      "Descarga cada portada de destacado.",
+      "Sube a tu historia el contenido del tema. Luego toca Destacar y crea el destacado con su nombre.",
+      "En Editar destacado, toca Editar portada y elige la imagen que descargaste."
+    ]
+  },
+  "facebook": [
+    {
+      "titulo": "Categoría",
+      "texto": "Taller de reparación de automóviles"
+    },
+    {
+      "titulo": "Dirección",
+      "texto": "Ligada a «Taller mecánico y eléctrico Yamamoto», Los Mochis"
+    },
+    {
+      "titulo": "Teléfono",
+      "texto": "668 812 1859"
+    },
+    {
+      "titulo": "Horario",
+      "texto": "Cargado en la página"
+    },
+    {
+      "titulo": "Área de servicio",
+      "texto": "Los Mochis, Sinaloa"
+    },
+    {
+      "titulo": "Instagram",
+      "texto": "Vinculado: @yamamototaller"
+    }
+  ],
+  "cuidados": [
+    {
+      "titulo": "Publica tres veces por semana",
+      "texto": "Lunes, miércoles y viernes. Ya tienes las piezas y sus textos listos."
+    },
+    {
+      "titulo": "Contesta las opiniones en menos de 48 horas",
+      "texto": "Sin discutir, sin datos del cliente en público y sin ofrecer descuentos a cambio de cambiar una opinión."
+    },
+    {
+      "titulo": "Pide opiniones solo a clientes reales",
+      "texto": "Después del servicio. Nunca compres opiniones ni ofrezcas regalos por ellas."
+    },
+    {
+      "titulo": "Mantén los mismos datos en todos lados",
+      "texto": "Si cambia el horario o un teléfono, cámbialo en Google, la web, Facebook e Instagram."
+    },
+    {
+      "titulo": "Sube fotos reales del taller",
+      "texto": "En Google, solo fotos de tu taller y tu equipo."
+    }
+  ],
+  "respuestas": [
+    {
+      "titulo": "Opinión positiva",
+      "texto": "Gracias por tu comentario, [nombre]. Nos da gusto que tu servicio haya salido bien. Aquí seguimos para lo que necesites: 668 812 1859."
+    },
+    {
+      "titulo": "Opinión neutra",
+      "texto": "Gracias por tu opinión, [nombre]. Nos interesa mejorar. Si quieres contarnos qué podemos hacer mejor, escríbenos por WhatsApp al 668 828 2888."
+    },
+    {
+      "titulo": "Opinión negativa",
+      "texto": "Hola, [nombre]. Lamentamos tu experiencia y gracias por avisarnos. Queremos revisar tu caso: escríbenos por WhatsApp al 668 828 2888 o llama al 668 812 1859 con la fecha y los datos de tu vehículo."
+    }
+  ],
+  "enlaces": [
+    {
+      "nombre": "Tu página web",
+      "url": "https://talleryamamoto.com"
+    },
+    {
+      "nombre": "Tu ficha en Google Maps",
+      "url": "https://www.google.com/maps/place/Yamamoto+Los+Mochis/@25.7887679,-108.9873663,17z/data=!3m1!4b1!4m6!3m5!1s0x86ba2f51b18c9cbf:0x955551ad44caea1d!8m2!3d25.7887679!4d-108.9873663!16s%2Fg%2F1tfkr68c"
+    },
+    {
+      "nombre": "Tu página de Facebook",
+      "url": "https://www.facebook.com/YamamotoTaller"
+    },
+    {
+      "nombre": "Tu Instagram",
+      "url": "https://www.instagram.com/yamamototaller/"
+    }
+  ],
+  "accesos": [
+    {
+      "cuenta": "Ficha de Google",
+      "detalle": "Titular y forma de acceso por confirmar."
+    },
+    {
+      "cuenta": "Página web (GitHub y Vercel)",
+      "detalle": "Titular y forma de acceso por confirmar."
+    },
+    {
+      "cuenta": "Dominio talleryamamoto.com",
+      "detalle": "Titular y forma de acceso por confirmar."
+    },
+    {
+      "cuenta": "Facebook",
+      "detalle": "Titular y forma de acceso por confirmar."
+    },
+    {
+      "cuenta": "Instagram",
+      "detalle": "La cuenta la manejas tú; no contamos con el acceso."
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Afinación",
+      "imagen": "yamamoto-pieza-01-afinacion-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-01-afinacion-1200x900.jpg",
+      "instagram": "Afinación en Los Mochis. Es nuestro servicio principal y trabajamos con aceite Mobil y Castrol. Cotiza por WhatsApp con la marca, modelo y año de tu auto: 668 828 2888. Morelos 137 Ote., Centro. #AfinacionLosMochis #TallerMecanicoLosMochis #MecanicaAutomotriz #LosMochis",
+      "facebook": "Afinación en Los Mochis. Es nuestro servicio principal y trabajamos con aceite Mobil y Castrol. Cotiza por WhatsApp con la marca, modelo y año de tu auto: 668 828 2888.",
+      "google": "Afinación en Los Mochis con aceite Mobil y Castrol. Cotiza por WhatsApp con la marca, modelo y año de tu auto. Botón: Llamar.",
+      "dia": "lunes"
+    },
+    {
+      "titulo": "Cambio de aceite",
+      "imagen": "yamamoto-pieza-02-cambio-aceite-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-02-cambio-aceite-1200x900.jpg",
+      "instagram": "Cambio de aceite Mobil y Castrol. Dinos marca, modelo y año de tu auto y te cotizamos por WhatsApp: 668 828 2888. #CambioDeAceite #AfinacionLosMochis #TallerMecanicoLosMochis #LosMochis",
+      "facebook": "Cambio de aceite Mobil y Castrol. Dinos marca, modelo y año de tu auto y te cotizamos por WhatsApp: 668 828 2888.",
+      "google": "Cambio de aceite con productos Mobil y Castrol. Cotiza por WhatsApp con marca, modelo y año.",
+      "dia": "miércoles"
+    },
+    {
+      "titulo": "Frenos y balatas",
+      "imagen": "yamamoto-pieza-03-frenos-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-03-frenos-1200x900.jpg",
+      "instagram": "Revisión y cambio de frenos y balatas en Los Mochis. Agenda por WhatsApp: 668 828 2888. #FrenosLosMochis #TallerMecanicoLosMochis #MecanicaAutomotriz #LosMochis",
+      "facebook": "Revisión y cambio de frenos y balatas en el Centro de Los Mochis. Agenda por WhatsApp: 668 828 2888.",
+      "google": "Revisión y cambio de frenos y balatas. Agenda por WhatsApp.",
+      "dia": "viernes"
+    },
+    {
+      "titulo": "Fallas eléctricas",
+      "imagen": "yamamoto-pieza-04-fallas-electricas-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-04-fallas-electricas-1200x900.jpg",
+      "instagram": "¿Tu auto no enciende o tiene fallas eléctricas? Hacemos diagnóstico de fallas eléctricas y de motor, y revisamos marchas, alternadores y baterías. WhatsApp 668 828 2888. #FallasElectricas #TallerElectricoLosMochis #MecanicaAutomotriz #LosMochis",
+      "facebook": "¿Tu auto no enciende o tiene fallas eléctricas? Hacemos diagnóstico de fallas eléctricas y de motor, y revisamos marchas, alternadores y baterías. WhatsApp 668 828 2888.",
+      "google": "Diagnóstico y reparación de fallas eléctricas y de motor: marchas, alternadores y baterías.",
+      "dia": "lunes siguiente"
+    },
+    {
+      "titulo": "Suspensión y dirección",
+      "imagen": "yamamoto-pieza-05-suspension-direccion-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-05-suspension-direccion-1200x900.jpg",
+      "instagram": "Revisión y reparación de suspensión, amortiguadores, dirección y cremallera. Cotiza por WhatsApp: 668 828 2888. #SuspensionAutomotriz #TallerMecanicoLosMochis #MecanicaAutomotriz #LosMochis",
+      "facebook": "Revisión y reparación de suspensión, amortiguadores, dirección y cremallera. Cotiza por WhatsApp: 668 828 2888.",
+      "google": "Revisión y reparación de suspensión, amortiguadores, dirección y cremallera.",
+      "dia": "miércoles siguiente"
+    },
+    {
+      "titulo": "Flotillas",
+      "imagen": "yamamoto-pieza-06-flotillas-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-06-flotillas-1200x900.jpg",
+      "instagram": "Servicio a flotillas de empresas con crédito a 30 días, previo historial crediticio. Escríbenos por WhatsApp: 668 828 2888. #Flotillas #MantenimientoDeFlotillas #LosMochis #TallerMecanicoLosMochis",
+      "facebook": "Servicio a flotillas de empresas con crédito a 30 días, previo historial crediticio. Escríbenos por WhatsApp: 668 828 2888.",
+      "google": "Servicio a flotillas de empresas con crédito a 30 días, previo historial crediticio.",
+      "dia": "viernes siguiente"
+    },
+    {
+      "titulo": "Refacciones",
+      "imagen": "yamamoto-pieza-07-refacciones-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-07-refacciones-1200x900.jpg",
+      "instagram": "Refacciones automotrices e insumos. Dinos marca, modelo y año de tu auto y te cotizamos por WhatsApp: 668 828 2888. #RefaccionesLosMochis #RefaccionesAutomotrices #LosMochis",
+      "facebook": "Refacciones automotrices e insumos. Dinos marca, modelo y año de tu auto y te cotizamos por WhatsApp: 668 828 2888.",
+      "google": "Refacciones automotrices e insumos. Cotiza por WhatsApp con marca, modelo y año.",
+      "dia": "lunes siguiente"
+    },
+    {
+      "titulo": "Garantía",
+      "imagen": "yamamoto-pieza-08-garantia-1080x1350.jpg",
+      "imagenGoogle": "yamamoto-pieza-08-garantia-1200x900.jpg",
+      "instagram": "Damos garantía en nuestros servicios. Pregunta las condiciones por WhatsApp: 668 828 2888. Morelos 137 Ote., Centro, Los Mochis. #TallerMecanicoLosMochis #LosMochis #MecanicaAutomotriz",
+      "facebook": "Damos garantía en nuestros servicios. Pregunta las condiciones por WhatsApp: 668 828 2888.",
+      "google": "Garantía en nuestros servicios. Pregunta las condiciones por WhatsApp.",
+      "dia": "miércoles siguiente"
+    }
+  ],
+  "pendientes": [
+    "talleryamamoto.com declara 'dominio-pendiente.example' como dirección oficial: corregir en la web",
+    "talleryamamoto.com dice 'Taller Automotriz Yamamoto': unificar con la ficha",
+    "Facebook: la portada y el perfil publicados se cambiaron el 2-dic; acordar con Christian volver a poner los profesionales",
+    "Facebook (revisado 3-dic): sigue el nombre 'Refaccionaria Taller Yamamoto', la presentación anterior y no se ve el enlace a talleryamamoto.com",
+    "Confirmar que Christian aprobó las 8 publicaciones",
+    "Confirmar titular de cada acceso",
+    "Aprobar la carta",
+    "Video de 30 segundos: se puede salir sin él (el paso ya funciona con tarjetas)"
+  ],
+  "criterio": {
+    "titulo": "Menos es más.",
+    "frase": "Una imagen real y ordenada dice más que un cartel lleno de todo.",
+    "hoy": {
+      "imagen": "capturas/facebook-despues.webp",
+      "alt": "Portada publicada hoy en Facebook",
+      "nota": "Se cambió el 2 de diciembre. Facebook la marca como «Contenido generado con IA» y junta logo, titulares, un sello y tres servicios en una sola imagen."
+    },
+    "fotos": [
+      {
+        "imagen": "fotos/fachada-1.jpg",
+        "alt": "Fachada del taller"
+      },
+      {
+        "imagen": "fotos/fachada-2.jpg",
+        "alt": "Fachada del taller desde la calle"
+      }
+    ],
+    "notaFotos": "Fotos reales de tu taller. Nuestro trabajo parte de lo que nos enviaste: mejorarlo sin que deje de ser real.",
+    "reglas": [
+      {
+        "titulo": "Partir de lo real",
+        "texto": "Tu taller, tu gente y tu trabajo. Google pide que las fotos de tu ficha representen la realidad, sin cambios importantes ni exceso de filtros o inteligencia artificial."
+      },
+      {
+        "titulo": "Diseñar con intención",
+        "texto": "Tus piezas están pensadas: un mensaje principal, textos ordenados y tus datos a la vista."
+      },
+      {
+        "titulo": "La inteligencia artificial, con medida",
+        "texto": "Una imagen generada puede mostrar un taller que no es el tuyo. Úsala como apoyo, no como reemplazo."
+      },
+      {
+        "titulo": "No amontonar",
+        "texto": "Varios titulares, sellos e íconos en la misma imagen compiten entre sí y se entiende menos."
+      }
+    ],
+    "fuente": {
+      "nombre": "Guía de fotos de Google para negocios",
+      "url": "https://support.google.com/business/answer/6123536?hl=es-419"
+    },
+    "recomendada": {
+      "imagen": "capturas/portada-preparada.jpg",
+      "avatar": "capturas/perfil-preparado.jpg",
+      "alt": "Portada y perfil profesionales",
+      "nota": "La portada y el perfil que diseñamos para ti. Te recomendamos volver a ponerlos."
+    }
+  }
+}

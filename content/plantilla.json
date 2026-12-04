@@ -1,0 +1,133 @@
+{
+  "estado": "borrador",
+  "negocio": "",
+  "persona": "",
+  "carta": {
+    "saludo": "",
+    "parrafos": [
+      "Cómo estaba antes (dato real).",
+      "Cómo quedó hoy.",
+      "Te lo mostramos paso a paso."
+    ],
+    "despedida": "Gracias por la confianza,"
+  },
+  "video": null,
+  "conexion": [
+    {
+      "titulo": "Google Maps",
+      "texto": "Te encuentran cuando buscan un taller. Ahí ven tu nombre, dirección, horario y opiniones."
+    },
+    {
+      "titulo": "Tu página web",
+      "texto": "Conocen tus servicios con calma y te escriben por WhatsApp desde cualquier botón."
+    },
+    {
+      "titulo": "Facebook e Instagram",
+      "texto": "Ven que el taller está activo. Deben decir lo mismo que Google y tu web."
+    }
+  ],
+  "comparaciones": [
+    {
+      "titulo": "Google Maps",
+      "frase": "",
+      "antes": {
+        "pendiente": "captura de antes"
+      },
+      "despues": {
+        "pendiente": "captura de después"
+      }
+    },
+    {
+      "titulo": "Página web",
+      "frase": "",
+      "antes": {
+        "pendiente": "captura de antes"
+      },
+      "despues": {
+        "pendiente": "captura de después"
+      }
+    },
+    {
+      "titulo": "Facebook",
+      "frase": "",
+      "antes": {
+        "pendiente": "captura de antes"
+      },
+      "despues": {
+        "pendiente": "captura de después"
+      }
+    },
+    {
+      "titulo": "Instagram",
+      "frase": "",
+      "antes": {
+        "pendiente": "captura de antes"
+      },
+      "despues": {
+        "pendiente": "captura de después"
+      }
+    }
+  ],
+  "datos": [],
+  "instagram": null,
+  "facebook": [],
+  "cuidados": [
+    {
+      "titulo": "Publica tres veces por semana",
+      "texto": "Lunes, miércoles y viernes. Ya tienes las piezas y sus textos listos."
+    },
+    {
+      "titulo": "Contesta las opiniones en menos de 48 horas",
+      "texto": "Sin discutir, sin datos del cliente en público y sin ofrecer descuentos a cambio de cambiar una opinión."
+    },
+    {
+      "titulo": "Pide opiniones solo a clientes reales",
+      "texto": "Después del servicio. Nunca compres opiniones ni ofrezcas regalos por ellas."
+    },
+    {
+      "titulo": "Mantén los mismos datos en todos lados",
+      "texto": "Si cambia el horario o un teléfono, cámbialo en Google, la web, Facebook e Instagram."
+    },
+    {
+      "titulo": "Sube fotos reales del taller",
+      "texto": "En Google, solo fotos de tu taller y tu equipo."
+    }
+  ],
+  "respuestas": [],
+  "enlaces": [],
+  "accesos": [],
+  "publicaciones": [],
+  "pendientes": [
+    "Llenar la entrega"
+  ],
+  "criterio": {
+    "titulo": "Menos es más.",
+    "frase": "Una imagen real y ordenada dice más que un cartel lleno de todo.",
+    "hoy": null,
+    "fotos": [],
+    "notaFotos": "Fotos reales de tu negocio. Nuestro trabajo parte de lo que nos enviaste: mejorarlo sin que deje de ser real.",
+    "reglas": [
+      {
+        "titulo": "Partir de lo real",
+        "texto": "Tu negocio, tu gente y tu trabajo. Google pide que las fotos de tu ficha representen la realidad, sin cambios importantes ni exceso de filtros o inteligencia artificial."
+      },
+      {
+        "titulo": "Diseñar con intención",
+        "texto": "Tus piezas están pensadas: un mensaje principal, textos ordenados y tus datos a la vista."
+      },
+      {
+        "titulo": "La inteligencia artificial, con medida",
+        "texto": "Una imagen generada puede mostrar un negocio que no es el tuyo. Úsala como apoyo, no como reemplazo."
+      },
+      {
+        "titulo": "No amontonar",
+        "texto": "Varios titulares, sellos e íconos en la misma imagen compiten entre sí y se entiende menos."
+      }
+    ],
+    "fuente": {
+      "nombre": "Guía de fotos de Google para negocios",
+      "url": "https://support.google.com/business/answer/6123536?hl=es-419"
+    },
+    "recomendada": null
+  }
+}

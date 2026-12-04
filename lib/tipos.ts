@@ -1,0 +1,22 @@
+export type Par = { titulo: string; texto: string };
+export type Lado = { imagen?: string; avatar?: string; alt?: string; datos?: string[]; nota?: string; pendiente?: string };
+export type Publicacion = { titulo: string; dia: string; imagen: string; imagenGoogle?: string; instagram: string; facebook: string; google: string };
+export type Entrega = {
+  estado: "borrador" | "lista";
+  negocio: string;
+  persona: string;
+  carta: { saludo: string; parrafos: string[]; despedida: string };
+  video: string | null;
+  conexion: Par[];
+  comparaciones: { titulo: string; frase: string; antes: Lado; despues: Lado }[];
+  criterio: null | { titulo: string; frase: string; hoy: Lado | null; recomendada?: Lado | null; fotos: { imagen: string; alt: string }[]; notaFotos: string; reglas: Par[]; fuente: { nombre: string; url: string } };
+  datos: { campo: string; valor: string }[];
+  instagram: null | { usuario: string; foto: string; porque: Par; notaDestacados: string; campos: (Par & { para: string })[]; destacados: { nombre: string; imagen: string; contenido: string }[]; pasos: string[] };
+  facebook: Par[];
+  cuidados: Par[];
+  respuestas: Par[];
+  enlaces: { nombre: string; url: string; nota?: string }[];
+  accesos: { cuenta: string; detalle: string }[];
+  publicaciones: Publicacion[];
+  pendientes: string[];
+};

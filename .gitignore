@@ -1,0 +1,9 @@
+.DS_Store
+._*
+.env*
+node_modules/
+.next/
+out/
+.vercel
+*.tsbuildinfo
+_to_delete/
