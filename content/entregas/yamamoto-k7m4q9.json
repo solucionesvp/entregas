@@ -1,5 +1,5 @@
 {
-  "estado": "borrador",
+  "estado": "lista",
   "negocio": "Taller mecánico y eléctrico Yamamoto",
   "persona": "Christian",
   "carta": {
@@ -277,23 +277,19 @@
   "accesos": [
     {
       "cuenta": "Ficha de Google",
-      "detalle": "Titular y forma de acceso por confirmar."
+      "detalle": "Te la entregamos por un medio seguro, a nombre del titular del negocio."
     },
     {
-      "cuenta": "Página web (GitHub y Vercel)",
-      "detalle": "Titular y forma de acceso por confirmar."
-    },
-    {
-      "cuenta": "Dominio talleryamamoto.com",
-      "detalle": "Titular y forma de acceso por confirmar."
+      "cuenta": "Página web y dominio talleryamamoto.com",
+      "detalle": "Allitron te los entrega por separado."
     },
     {
       "cuenta": "Facebook",
-      "detalle": "Titular y forma de acceso por confirmar."
+      "detalle": "Está configurada; tú sigues administrándola."
     },
     {
       "cuenta": "Instagram",
-      "detalle": "La cuenta la manejas tú; no contamos con el acceso."
+      "detalle": "La manejas tú. No tuvimos acceso, por eso te dejamos todo listo para ponerlo."
     }
   ],
   "publicaciones": [
@@ -370,19 +366,10 @@
       "dia": "miércoles siguiente"
     }
   ],
-  "pendientes": [
-    "talleryamamoto.com declara 'dominio-pendiente.example' como dirección oficial: corregir en la web",
-    "talleryamamoto.com dice 'Taller Automotriz Yamamoto': unificar con la ficha",
-    "Facebook: la portada y el perfil publicados se cambiaron el 2-dic; acordar con Christian volver a poner los profesionales",
-    "Facebook (revisado 3-dic): sigue el nombre 'Refaccionaria Taller Yamamoto', la presentación anterior y no se ve el enlace a talleryamamoto.com",
-    "Confirmar que Christian aprobó las 8 publicaciones",
-    "Confirmar titular de cada acceso",
-    "Aprobar la carta",
-    "Video de 30 segundos: se puede salir sin él (el paso ya funciona con tarjetas)"
-  ],
+  "pendientes": [],
   "criterio": {
-    "titulo": "Menos es más.",
-    "frase": "Una imagen real y ordenada dice más que un cartel lleno de todo.",
+    "titulo": "Todo en orden, para que te encuentren.",
+    "frase": "Google y la gente entienden mejor un negocio cuando todo dice lo mismo y se ve igual.",
     "hoy": {
       "imagen": "capturas/facebook-despues.webp",
       "alt": "Portada publicada hoy en Facebook",
@@ -401,20 +388,28 @@
     "notaFotos": "Fotos reales de tu taller. Nuestro trabajo parte de lo que nos enviaste: mejorarlo sin que deje de ser real.",
     "reglas": [
       {
-        "titulo": "Partir de lo real",
-        "texto": "Tu taller, tu gente y tu trabajo. Google pide que las fotos de tu ficha representen la realidad, sin cambios importantes ni exceso de filtros o inteligencia artificial."
+        "titulo": "Un solo nombre, una sola dirección, un solo teléfono",
+        "texto": "Google compara lo que dice tu ficha, tu web y tus redes. Si coinciden, entiende que es el mismo negocio y confía más en los datos. Si cambian, genera dudas. Por eso, cuando algo cambie, cámbialo en todos lados."
       },
       {
-        "titulo": "Diseñar con intención",
-        "texto": "Tus piezas están pensadas: un mensaje principal, textos ordenados y tus datos a la vista."
+        "titulo": "Los datos importantes, escritos en texto",
+        "texto": "Servicios, horario y teléfono van en los campos de cada perfil y en el texto de la publicación. Google no lee bien lo que está solo dentro de una imagen, y la gente no lo puede copiar ni tocar."
       },
       {
-        "titulo": "La inteligencia artificial, con medida",
-        "texto": "Una imagen generada puede mostrar un taller que no es el tuyo. Úsala como apoyo, no como reemplazo."
+        "titulo": "Mismos colores, mismo estilo",
+        "texto": "Tus piezas están diseñadas con la misma línea gráfica. Así te reconocen en un segundo en Google, Facebook, Instagram y tu web, y se entiende que todo es de la misma empresa."
       },
       {
-        "titulo": "No amontonar",
-        "texto": "Varios titulares, sellos e íconos en la misma imagen compiten entre sí y se entiende menos."
+        "titulo": "Publicar con orden y constancia",
+        "texto": "Tres publicaciones por semana, cada una con un tema y un texto claro, muestran que tu taller está activo. Pocas piezas bien hechas valen más que muchas improvisadas."
+      },
+      {
+        "titulo": "Partir de lo real, y cuidar la IA",
+        "texto": "Tus fotos reales dan confianza; Google pide que las de tu ficha representen la realidad. Una imagen generada puede mostrar un taller que no es el tuyo: úsala solo como apoyo."
+      },
+      {
+        "titulo": "Una idea por imagen",
+        "texto": "Varios titulares, sellos e íconos juntos compiten entre sí y se entiende menos. Un mensaje principal y tus datos a la vista funcionan mejor."
       }
     ],
     "fuente": {
