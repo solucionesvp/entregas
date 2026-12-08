@@ -1,0 +1,327 @@
+{
+  "estado": "lista",
+  "negocio": "Acero'S LyM Nayarit",
+  "persona": "César",
+  "carta": {
+    "saludo": "César:",
+    "parrafos": [
+      "Cuando empezamos, tu negocio ya tenía más de 24 años y una calificación de 4.5 con 102 opiniones en Google. Lo que faltaba era que todo se viera igual y dijera lo mismo.",
+      "Hoy tu ficha de Google, Facebook e Instagram comparten nombre, dirección y teléfono, con una imagen de la misma línea. Además, tu nueva página web está lista. Quien te busca encuentra lámina, PTR y montén en Tepic, y cómo cotizar por WhatsApp.",
+      "Te queremos mostrar cómo quedó todo y dejarte el material listo para usar."
+    ],
+    "despedida": "Gracias por la confianza,"
+  },
+  "video": null,
+  "conexion": [
+    {
+      "titulo": "Google Maps",
+      "texto": "Te encuentran cuando buscan lámina, PTR o montén en Tepic. Ahí ven tu nombre, dirección, horario y opiniones."
+    },
+    {
+      "titulo": "Tu nueva página web",
+      "texto": "Conocen tus productos con calma y te escriben por WhatsApp desde cualquier botón."
+    },
+    {
+      "titulo": "Facebook e Instagram",
+      "texto": "Ven que el negocio está activo. Deben decir lo mismo que Google y tu web."
+    }
+  ],
+  "comparaciones": [
+    {
+      "titulo": "Google Maps",
+      "frase": "Actualizamos la descripción y las categorías de tu ficha para que digan lo que vendes.",
+      "antes": {
+        "imagen": "capturas/google-antes.jpg",
+        "alt": "Ficha de Google antes de los cambios",
+        "nota": "Cómo estaba el 22 de noviembre de 2026."
+      },
+      "despues": {
+        "imagen": "capturas/google-despues.jpg",
+        "alt": "Ficha de Google de Acero'S L y M después de los cambios",
+        "nota": "Cómo quedó el 23 de noviembre de 2026."
+      }
+    },
+    {
+      "titulo": "Página web",
+      "frase": "Diseñamos una página nueva donde se ve qué vendes y cómo cotizar por WhatsApp.",
+      "antes": {
+        "datos": [
+          "Hoy aceroslym.com muestra una página anterior."
+        ]
+      },
+      "despues": {
+        "imagen": "capturas/web-despues.jpg",
+        "alt": "Portada de la nueva página web de Acero'S LyM",
+        "nota": "Vista de la portada de tu nueva página. Se publica cuando se defina el dominio."
+      }
+    },
+    {
+      "titulo": "Facebook",
+      "frase": "Diseñamos una portada y un perfil nuevos, y dejamos configurados los datos de tu página.",
+      "antes": {
+        "imagen": "capturas/facebook-antes.jpg",
+        "alt": "Página de Facebook antes",
+        "nota": "Cómo estaba el 22 de noviembre de 2026."
+      },
+      "despues": {
+        "imagen": "capturas/portada-facebook.jpg",
+        "avatar": "capturas/perfil-facebook.jpg",
+        "alt": "Portada y foto de perfil nuevas de Acero'S LyM",
+        "nota": "Tu portada y tu foto de perfil. Puedes descargarlas."
+      }
+    },
+    {
+      "titulo": "Instagram",
+      "frase": "Dejamos el nombre, la biografía y las historias destacadas listos para que te encuentren.",
+      "antes": {
+        "imagen": "capturas/instagram-antes.jpg",
+        "alt": "Perfil de Instagram antes",
+        "nota": "Cómo estaba el 22 de noviembre de 2026."
+      },
+      "despues": {
+        "imagen": "capturas/instagram-despues.jpg",
+        "alt": "Perfil de Instagram con nombre, biografía y destacados nuevos",
+        "nota": "Así se ve tu perfil hoy."
+      }
+    }
+  ],
+  "datos": [
+    {
+      "campo": "Nombre",
+      "valor": "Acero'S LyM"
+    },
+    {
+      "campo": "Dirección",
+      "valor": "Perif. Libramiento #482, Col. El Armadillo, C.P. 63194, Tepic, Nayarit"
+    },
+    {
+      "campo": "WhatsApp",
+      "valor": "311 264 10 02"
+    },
+    {
+      "campo": "Teléfonos",
+      "valor": "311 218 38 81 · 311 219 59 15"
+    },
+    {
+      "campo": "Horario",
+      "valor": "Lunes a viernes de 8:30 a. m. a 5:30 p. m. Sábado de 8:30 a. m. a 1:30 p. m. Domingo cerrado. Días festivos oficiales: cerrado."
+    },
+    {
+      "campo": "Zona",
+      "valor": "Tepic, Xalisco, Samao y todo Nayarit"
+    }
+  ],
+  "instagram": null,
+  "facebook": [
+    {
+      "titulo": "Presentación",
+      "texto": "Lámina, PTR, montén, sólidos, anclaje y ferretería en Tepic, Nayarit, con el WhatsApp a la vista."
+    },
+    {
+      "titulo": "Botón de la página",
+      "texto": "Enviar mensaje"
+    },
+    {
+      "titulo": "Dirección",
+      "texto": "Tepic, Nayarit, C.P. 63194, ligada a tu ficha de Google"
+    },
+    {
+      "titulo": "Teléfono",
+      "texto": "311 264 10 02"
+    },
+    {
+      "titulo": "Área de servicio",
+      "texto": "Tepic y Nayarit"
+    },
+    {
+      "titulo": "Instagram",
+      "texto": "Configurado: @aceroslym con nombre, biografía y cinco historias destacadas"
+    }
+  ],
+  "cuidados": [
+    {
+      "titulo": "Publica tres veces por semana",
+      "texto": "Lunes, miércoles y viernes. Ya tienes las ocho primeras piezas y sus textos listos."
+    },
+    {
+      "titulo": "Contesta las opiniones en menos de 48 horas",
+      "texto": "Nombra el material o servicio y Tepic, Nayarit. Sin discutir, sin precios y sin culpar."
+    },
+    {
+      "titulo": "Pide opiniones solo a clientes reales",
+      "texto": "Al entregar un pedido, manda el enlace de opinión por WhatsApp. Nunca compres opiniones."
+    },
+    {
+      "titulo": "Mantén los mismos datos en todos lados",
+      "texto": "Si cambia el horario o un teléfono, cámbialo en Google, la web, Facebook e Instagram."
+    },
+    {
+      "titulo": "Sube fotos reales a la ficha",
+      "texto": "Cinco a diez fotos nuevas al mes: fachada, almacén, material y trabajos."
+    },
+    {
+      "titulo": "No cambies el nombre de la ficha sin avisarnos",
+      "texto": "Google puede suspenderla si el cambio no se hace bien."
+    }
+  ],
+  "respuestas": [
+    {
+      "titulo": "Opinión positiva",
+      "texto": "Gracias por tu opinión, [nombre]. Nos da gusto que tu compra haya salido bien. En Acero'S LyM, Tepic, seguimos para lo que necesites: WhatsApp 311 264 10 02."
+    },
+    {
+      "titulo": "Opinión neutra",
+      "texto": "Gracias por tu opinión, [nombre]. Nos interesa mejorar. Si quieres contarnos qué podemos hacer mejor, escríbenos por WhatsApp al 311 264 10 02."
+    },
+    {
+      "titulo": "Opinión negativa",
+      "texto": "Hola, [nombre]. Lamentamos tu experiencia y gracias por avisarnos. Queremos revisar tu caso: escríbenos por WhatsApp al 311 264 10 02 con tu nombre y los datos de tu pedido."
+    }
+  ],
+  "enlaces": [
+    {
+      "nombre": "Tu ficha en Google Maps",
+      "url": "https://maps.app.goo.gl/MVEauroyYQVgsLGG6"
+    },
+    {
+      "nombre": "Tu página de Facebook",
+      "url": "https://www.facebook.com/aceroslymtepic"
+    },
+    {
+      "nombre": "Tu Instagram",
+      "url": "https://www.instagram.com/aceroslym/"
+    }
+  ],
+  "accesos": [
+    {
+      "cuenta": "Ficha de Google",
+      "detalle": "Te la entregamos por un medio seguro, a nombre del titular del negocio."
+    },
+    {
+      "cuenta": "Página web nueva y dominio",
+      "detalle": "Allitron te los entrega por separado."
+    },
+    {
+      "cuenta": "Facebook",
+      "detalle": "Está configurada; tú sigues administrándola."
+    },
+    {
+      "cuenta": "Instagram",
+      "detalle": "Está configurada; tú sigues administrándola."
+    }
+  ],
+  "publicaciones": [
+    {
+      "titulo": "Presentación",
+      "dia": "lunes",
+      "imagen": "aceros-01_presentacion_proveedor-de-acero-en-tepic-1080x1350.jpg",
+      "instagram": "Acero'S LyM, tu proveedor de acero en Tepic, Nayarit.\nLámina, montén, PTR y ferretería en un solo lugar, con asesoría para elegir el material correcto para tu obra o taller.\n📍 Perif. Libramiento #482, Col. El Armadillo, Tepic.\n🕗 Lunes a viernes 8:30 a.m. a 5:30 p.m. · Sábado 8:30 a.m. a 1:30 p.m.\nCotiza por WhatsApp 311 264 10 02.\n#Tepic #Nayarit #LaminaTepic #PTR #Monten",
+      "facebook": "Acero'S LyM, tu proveedor de acero en Tepic, Nayarit.\nLámina, montén, PTR y ferretería en un solo lugar, con asesoría para elegir el material correcto para tu obra o taller.\n📍 Perif. Libramiento #482, Col. El Armadillo, Tepic.\n🕗 Lunes a viernes 8:30 a.m. a 5:30 p.m. · Sábado 8:30 a.m. a 1:30 p.m.\nCotiza por WhatsApp 311 264 10 02.",
+      "google": "Acero'S LyM, tu proveedor de acero en Tepic, Nayarit. Lámina, montén, PTR y ferretería en un solo lugar, con asesoría para elegir el material correcto para tu obra o taller."
+    },
+    {
+      "titulo": "Lámina",
+      "dia": "miércoles",
+      "imagen": "aceros-02_lamina_revisa-el-calibre-1080x1350.jpg",
+      "instagram": "Lámina para techo en Tepic, Nayarit: revisa el calibre antes de comprar.\nEl calibre cambia el espesor y la resistencia, y el correcto depende de tu claro y del uso. Cuéntanos tu medida y te orientamos.\nCotiza por WhatsApp 311 264 10 02.\n#Tepic #Nayarit #LaminaTepic #Techos #Lamina",
+      "facebook": "Lámina para techo en Tepic, Nayarit: revisa el calibre antes de comprar.\nEl calibre cambia el espesor y la resistencia, y el correcto depende de tu claro y del uso. Cuéntanos tu medida y te orientamos.\nCotiza por WhatsApp 311 264 10 02.",
+      "google": "Lámina para techo en Tepic, Nayarit: revisa el calibre antes de comprar. El calibre cambia el espesor y la resistencia, y el correcto depende de tu claro y del uso. Cuéntanos tu medida y te orientamos."
+    },
+    {
+      "titulo": "PTR",
+      "dia": "viernes",
+      "imagen": "aceros-03_ptr_calibre-y-medida-correctos-1080x1350.jpg",
+      "instagram": "PTR para estructuras, portones y herrería en Tepic: calibre y medida correctos a la primera.\nDinos medida, calibre y cantidad y te cotizamos.\nWhatsApp 311 264 10 02.\n#Tepic #Nayarit #PTR #Herreria #AceroTepic",
+      "facebook": "PTR para estructuras, portones y herrería en Tepic: calibre y medida correctos a la primera.\nDinos medida, calibre y cantidad y te cotizamos.\nWhatsApp 311 264 10 02.",
+      "google": "PTR para estructuras, portones y herrería en Tepic: calibre y medida correctos a la primera. Dinos medida, calibre y cantidad y te cotizamos."
+    },
+    {
+      "titulo": "Asesoría",
+      "dia": "lunes",
+      "imagen": "aceros-04_asesoria_manda-tu-lista-de-materiales-1080x1350.jpg",
+      "instagram": "Cómo cotizar lámina y PTR en Tepic por WhatsApp.\nManda la lista de materiales de tu proyecto con medidas, calibres y cantidades. Nosotros te respondemos.\nWhatsApp 311 264 10 02.\n#Tepic #Nayarit #Construccion #Acero #LaminaTepic",
+      "facebook": "Cómo cotizar lámina y PTR en Tepic por WhatsApp.\nManda la lista de materiales de tu proyecto con medidas, calibres y cantidades. Nosotros te respondemos.\nWhatsApp 311 264 10 02.",
+      "google": "Cómo cotizar lámina y PTR en Tepic por WhatsApp. Manda la lista de materiales de tu proyecto con medidas, calibres y cantidades. Nosotros te respondemos."
+    },
+    {
+      "titulo": "Corte plasma",
+      "dia": "miércoles",
+      "imagen": "aceros-05_corte-plasma_a-tu-medida-1080x1350.jpg",
+      "instagram": "Corte plasma CNC y doblez en Tepic, Nayarit.\nCortes de acero según las especificaciones de tu proyecto. Trae tu diseño o cuéntanos qué necesitas.\nWhatsApp 311 264 10 02.\n#Tepic #Nayarit #CortePlasma #CNC #Herreria",
+      "facebook": "Corte plasma CNC y doblez en Tepic, Nayarit.\nCortes de acero según las especificaciones de tu proyecto. Trae tu diseño o cuéntanos qué necesitas.\nWhatsApp 311 264 10 02.",
+      "google": "Corte plasma CNC y doblez en Tepic, Nayarit. Cortes de acero según las especificaciones de tu proyecto. Trae tu diseño o cuéntanos qué necesitas."
+    },
+    {
+      "titulo": "Montén y sólidos",
+      "dia": "viernes",
+      "imagen": "aceros-06_solidos_monten-solera-angulo-1080x1350.jpg",
+      "instagram": "Montén, solera, ángulo y sólidos en Tepic, Nayarit.\nManda tu lista de materiales por WhatsApp 311 264 10 02 y te cotizamos.\n#Tepic #Nayarit #Monten #Acero #Herreria",
+      "facebook": "Montén, solera, ángulo y sólidos en Tepic, Nayarit.\nManda tu lista de materiales por WhatsApp 311 264 10 02 y te cotizamos.",
+      "google": "Montén, solera, ángulo y sólidos en Tepic, Nayarit. Manda tu lista de materiales por WhatsApp 311 264 10 02 y te cotizamos."
+    },
+    {
+      "titulo": "Anclaje",
+      "dia": "lunes",
+      "imagen": "aceros-07_anclaje_bien-resuelto-1080x1350.jpg",
+      "instagram": "Anclaje para estructuras en Tepic, Nayarit.\nConsulta las especificaciones de anclaje para tu proyecto y te orientamos con el material.\nWhatsApp 311 264 10 02.\n#Tepic #Nayarit #Anclaje #Estructuras #Construccion",
+      "facebook": "Anclaje para estructuras en Tepic, Nayarit.\nConsulta las especificaciones de anclaje para tu proyecto y te orientamos con el material.\nWhatsApp 311 264 10 02.",
+      "google": "Anclaje para estructuras en Tepic, Nayarit. Consulta las especificaciones de anclaje para tu proyecto y te orientamos con el material."
+    },
+    {
+      "titulo": "Corte y doblez",
+      "dia": "miércoles",
+      "imagen": "aceros-08_doblez_corte-y-doblez-de-lamina-lisa-1080x1350.jpg",
+      "instagram": "Corte y doblez de lámina lisa en Tepic, Nayarit.\nPrecisión y acabado para tus proyectos. Dinos qué necesitas y lo preparamos.\nWhatsApp 311 264 10 02.\n#Tepic #Nayarit #LaminaTepic #Doblez #CorteDeLamina",
+      "facebook": "Corte y doblez de lámina lisa en Tepic, Nayarit.\nPrecisión y acabado para tus proyectos. Dinos qué necesitas y lo preparamos.\nWhatsApp 311 264 10 02.",
+      "google": "Corte y doblez de lámina lisa en Tepic, Nayarit. Precisión y acabado para tus proyectos. Dinos qué necesitas y lo preparamos."
+    }
+  ],
+  "pendientes": [],
+  "criterio": {
+    "titulo": "Todo en orden, para que te encuentren.",
+    "frase": "Google y la gente entienden mejor un negocio cuando todo dice lo mismo y se ve igual.",
+    "hoy": null,
+    "recomendada": null,
+    "fotos": [
+      {
+        "imagen": "fotos/fachada.jpg",
+        "alt": "Fachada de Acero'S LyM en Tepic"
+      },
+      {
+        "imagen": "fotos/nosotros.jpg",
+        "alt": "Equipo de Acero'S LyM"
+      }
+    ],
+    "notaFotos": "Fotos reales de tu negocio. Nuestro trabajo parte de lo que nos enviaste: mejorarlo sin que deje de ser real.",
+    "reglas": [
+      {
+        "titulo": "Un solo nombre, una sola dirección, un solo teléfono",
+        "texto": "Google compara lo que dice tu ficha, tu web y tus redes. Si coinciden, entiende que es el mismo negocio y confía más en los datos. Si cambian, genera dudas. Por eso, cuando algo cambie, cámbialo en todos lados."
+      },
+      {
+        "titulo": "Los datos importantes, escritos en texto",
+        "texto": "Productos, servicios, horario y teléfono van en los campos de cada perfil y en el texto de la publicación. Google no lee bien lo que está solo dentro de una imagen, y la gente no lo puede copiar ni tocar."
+      },
+      {
+        "titulo": "Mismos colores, mismo estilo",
+        "texto": "Tus piezas están diseñadas con la misma línea gráfica. Así te reconocen en un segundo en Google, Facebook, Instagram y tu web, y se entiende que todo es de la misma empresa."
+      },
+      {
+        "titulo": "Publicar con orden y constancia",
+        "texto": "Tres publicaciones por semana, cada una con un tema y un texto claro, muestran que tu negocio está activo. Pocas piezas bien hechas valen más que muchas improvisadas."
+      },
+      {
+        "titulo": "Partir de lo real, y cuidar la IA",
+        "texto": "Tus fotos reales dan confianza; Google pide que las de tu ficha representen la realidad. Una imagen generada puede mostrar un taller que no es el tuyo: úsala solo como apoyo."
+      },
+      {
+        "titulo": "Una idea por imagen",
+        "texto": "Varios titulares, sellos e íconos juntos compiten entre sí y se entiende menos. Un mensaje principal y tus datos a la vista funcionan mejor."
+      }
+    ],
+    "fuente": {
+      "nombre": "Guía de fotos de Google para negocios",
+      "url": "https://support.google.com/business/answer/6123536?hl=es-419"
+    }
+  }
+}

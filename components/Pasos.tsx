@@ -133,13 +133,13 @@ function Datos({ e, m }: P) {
 }
 
 function Redes({ e, base, m }: P) {
-  const ig = e.instagram!;
+  const ig = e.instagram;
   const fb = e.comparaciones.find((c) => c.titulo === "Facebook")?.despues;
   return (
     <>
       {e.facebook.length > 0 && (
         <>
-          <h2 className="primero">Facebook: ya quedó configurado</h2>
+          <h2 className="primero">{ig ? "Facebook: ya quedó configurado" : "Facebook e Instagram: ya quedaron configurados"}</h2>
           <ul className="lista">
             {e.facebook.map((c) => <li key={c.titulo}><div><span className="campo">{c.titulo}</span><p>{c.texto}</p></div><span className="palomita" aria-label="Configurado">✓</span></li>)}
           </ul>
@@ -152,6 +152,8 @@ function Redes({ e, base, m }: P) {
           <div className="centro-btn"><Confirmar hecho={m.hecho("fb-ok")} onClick={() => m.marcar("fb-ok")} texto="Revisé Facebook" /></div>
         </>
       )}
+      {ig && (
+        <>
       <h2>Instagram: te toca a ti</h2>
       <div className="porque"><h3>{ig.porque.titulo}</h3><p>{ig.porque.texto}</p></div>
       <div className="tarjeta perfil">
@@ -187,6 +189,8 @@ function Redes({ e, base, m }: P) {
       </ul>
       <h2>Cómo ponerlo</h2>
       <div className="tarjeta"><ol className="numerada">{ig.pasos.map((p) => <li key={p}>{p}</li>)}</ol><Confirmar hecho={m.hecho("ig-pasos")} onClick={() => m.marcar("ig-pasos")} texto="Entendí los pasos" /></div>
+        </>
+      )}
     </>
   );
 }
@@ -268,6 +272,7 @@ export function armarPasos(e: Entrega): Paso[] {
     { id: "cambios", nombre: "Antes y después", resumen: "Lo que cambió en tu negocio", mini: e.comparaciones.find((c) => c.despues.imagen)?.despues.imagen, titulo: "Esto cambió.", alli: "Mira cada momento antes de confirmar.", requisitos: ids("cmp", e.comparaciones.length), Cuerpo: Cambios },
     ...(cri ? [{ id: "criterio", nombre: "Orden y SEO", resumen: "Por qué todo debe decir lo mismo", mini: cri.fotos[0]?.imagen, titulo: cri.titulo, alli: "Esto es importante para cuidar cómo te ven y cómo te encuentran.", requisitos: ids("cri", cri.reglas.length), Cuerpo: Criterio }] : []),
     { id: "datos", nombre: "Tus datos", resumen: "Nombre, teléfonos y horario", titulo: "Revisa que todo esté bien.", alli: "Con estos datos te buscan tus clientes. Confírmalos uno por uno.", requisitos: ids("dato", e.datos.length), Cuerpo: Datos },
+    ...(!ig && e.facebook.length ? [{ id: "redes", nombre: "Tus redes", resumen: "Facebook e Instagram, configurados", mini: e.comparaciones.find((c) => c.titulo === "Facebook")?.despues.avatar, titulo: "Tus redes, en orden.", alli: "Dejamos configurados tu Facebook y tu Instagram. Revisa cada dato.", requisitos: ["fb-ok"], Cuerpo: Redes }] : []),
     ...(ig ? [{ id: "redes", nombre: "Tus redes", resumen: "Facebook listo, Instagram por poner", mini: ig.foto, titulo: "Tus redes, en orden.", alli: "Instagram no lo tocamos porque no recibimos los datos de acceso. Aquí está todo listo para que lo pongas.", requisitos: [...(e.facebook.length ? ["fb-ok"] : []), "ig-foto", ...ids("ig", ig.campos.length), ...ids("dest", ig.destacados.length), "ig-pasos"], Cuerpo: Redes }] : []),
     { id: "publicaciones", nombre: "Publicaciones", resumen: `${n} piezas con sus textos`, mini: e.publicaciones[0] ? `publicaciones/${e.publicaciones[0].imagen}` : undefined, titulo: `Tus ${n} publicaciones.`, alli: "Revísalas una por una. Cada una trae su texto para cada red.", requisitos: ids("pub", n), Cuerpo: Publicaciones },
     { id: "cuidados", nombre: "Cuidarlo", resumen: "Lo que lo mantiene funcionando", titulo: "Para que siga funcionando.", alli: "Pocas reglas, constantes.", requisitos: ids("cui", e.cuidados.length), Cuerpo: Cuidados },
